@@ -1,0 +1,20 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "contractor_baton:item/contractor_baton_idle"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "contractor_baton:enabled": 0
+      },
+      "model": "contractor_baton:item/contractor_baton_idle"
+    },
+    {
+      "predicate": {
+        "contractor_baton:enabled": 1
+      },
+      "model": "contractor_baton:item/contractor_baton_animated"
+    }
+  ]
+}

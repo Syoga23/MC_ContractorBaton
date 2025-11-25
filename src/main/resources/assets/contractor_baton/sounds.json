@@ -1,0 +1,28 @@
+{
+  "contractor_baton_toggle": {
+
+    "subtitle": "sounds.contractor_baton.contractor_baton_toggle",
+    "sounds": [
+      {
+        "name": "contractor_baton:contractor_baton_toggle",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1,
+        "attenuation_distance": 16.0
+      }
+    ]
+  },
+  "contractor_baton_hit": {
+
+    "subtitle": "sounds.contractor_baton.contractor_baton_hit",
+    "sounds": [
+      {
+        "name": "contractor_baton:contractor_baton_hit",
+        "volume": 1.0,
+        "pitch": 1.0,
+        "weight": 1,
+        "attenuation_distance": 16.0
+      }
+    ]
+  }
+}
